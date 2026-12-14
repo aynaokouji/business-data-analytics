@@ -72,11 +72,11 @@
 
 通过媒体指标、搜索指标等数据，构建高校品牌影响力可视化大屏。
 
-### 📱 Douyin Content Analysis
+### 📱 Bilibili 3C Content Analysis
 
-短视频内容策略分析
+B站 3C 内容策略分析
 
-对抖音企业号评论数据进行清洗、情感分析，比较不同内容策略的用户反馈。
+5 个对标账号 30 条平衡样本（横评/单品各 15 条）统一快照，拆分账号、类型、时长与开场钩子对互动率的影响：极客湾平均互动率 11.92% 对其余 5.02%，差距主要来自投币；剔除极客湾后横评与单品几乎相同，开场先证明测试成本与方法比早要互动更能解释投币。
 
 ### 🛍️ 2026 Double 11 E-commerce Review
 
@@ -109,7 +109,7 @@ GitHub: https://github.com/aynaokouji/business-data-analytics
 ## 🗂 仓库结构
 
 - `01_python-basics/` — Python 基础练习
-- `02_marketing-analytics/` — 市场营销分析：咖啡定价 PSM、抖音内容分析、高校品牌分析、2026年双11复盘
+- `02_marketing-analytics/` — 市场营销分析：咖啡定价 PSM、B站 3C 内容分析、高校品牌分析、2026年双11复盘
 - `03_customer-analytics/` — 客户分析：会员流失、用户画像
 - `04_machine-learning/` — 机器学习：决策树、逻辑回归
 - `05_business-research/` — 商业研究：数字化转型、ESG、消费者研究
